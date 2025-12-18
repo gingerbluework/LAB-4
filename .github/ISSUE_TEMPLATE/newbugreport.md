@@ -1,3 +1,4 @@
+---
 name: Bug Report
 description: File a bug report
 title: "[Bug]: "
@@ -62,5 +63,8 @@ Thanks for taking the time to fill out this bug report!
       options:
         - label: I agree to follow this project's Code of Conduct
           required: true
+
+
+---
 
 
